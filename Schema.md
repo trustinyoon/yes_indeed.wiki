@@ -28,5 +28,6 @@
 | tech         	| string    	|                       	|
 | industry     	| string    	|                       	|
 | company_size 	| integer   	|                       	|
+## `technolgies`
 * `employer_id` and `applicant_id` references `users`
 * columns subject to change. `tech` could contain multiple technologies for multiple stacks
