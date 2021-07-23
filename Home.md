@@ -1,7 +1,7 @@
-Welcome to the glassdoor wiki!
+Welcome to the Yes Indeed wiki!
 
-# Glassdoor Design Documents
-Glassdoor Live
+# Yes Indeed Design Documents
+Yes Indeed Live
 - [MVP List](https://github.com/trustinyoon/glassdoor/wiki/MVP-List)
 - Schema
 - Sample State
