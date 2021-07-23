@@ -12,3 +12,21 @@
 * index on `email, unique: true` (figure out account_type and unique email conflict)
 * index on `session_token, unique: true`
 ## `jobs`
+| column name  	| data type 	| details               	|
+|--------------	|-----------	|-----------------------	|
+| id           	| integer   	| not null, primary key 	|
+| title        	| string    	| not null              	|
+| employer_id 	| integer   	| not null, foreign key         |
+| applicant_id 	| integer   	| foreign key                   |
+| description  	| text      	| not null              	|
+| apply_url    	| string    	|                       	|
+| location     	| string    	| not null              	|
+| remote_ok    	| boolean   	| not null              	|
+| salary       	| string    	|                       	|
+| tenure       	| string    	| not null              	|
+| role         	| string    	| not null              	|
+| tech         	| string    	|                       	|
+| industry     	| string    	|                       	|
+| company_size 	| integer   	|                       	|
+* `employer_id` and `applicant_id` references `users`
+* columns subject to change. `tech` could contain multiple technologies for multiple stacks
