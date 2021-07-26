@@ -18,7 +18,7 @@
 | `title`      	| string    	| not null              	|
 | `company`    	| string  	| not null, indexed             |
 | `employer_id` | integer   	| not null, indexed, foreign key|
-| `applicant_id`| integer   	| foreign key                   |
+| `applicant_id`| integer   	| array, foreign key            |
 | `description` | text      	| not null              	|
 | `apply_url`	| string    	|                       	|
 | `featured`   	| boolean    	| not null                      |
@@ -33,4 +33,4 @@
 | `created_at  	| datetime  	| not null                      |
 * `employer_id` and `applicant_id` references `users`
 * index on `employer_id`, `company`
-* `tech` is an array of languages/tools required for the role
+* `tech` and `applicant_id` are arrays
