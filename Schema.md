@@ -5,12 +5,14 @@
 | `id`           	| integer   	| not null, primary key     	|
 | `email`           	| string    	| not null, indexed, unique 	|
 | `employer`    	| boolean    	| not null                  	|
+| `job_ids`     	| integer    	| array                 	|
 | `password_digest` 	| string    	| not null                  	|
 | `session_token`   	| string    	| not null, indexed, unique 	|
 | `created_at`      	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
 * index on `email, unique: true` (figure out account_type and unique email conflict)
 * index on `session_token, unique: true`
+* `job_ids` is an array of job ids that are either a job seeker's applied to jobs or an employer's posted jobs
 ## `jobs`
 | column name  	| data type 	| details               	|
 |--------------	|-----------	|-----------------------	|
