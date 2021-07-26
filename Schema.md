@@ -16,18 +16,21 @@
 |--------------	|-----------	|-----------------------	|
 | id           	| integer   	| not null, primary key 	|
 | title        	| string    	| not null              	|
-| employer_id 	| integer   	| not null, foreign key         |
+| company      	| string  	| not null, indexed             |
+| employer_id 	| integer   	| not null, indexed, foreign key|
 | applicant_id 	| integer   	| foreign key                   |
 | description  	| text      	| not null              	|
 | apply_url    	| string    	|                       	|
+| featured    	| boolean    	| not null                      |
 | location     	| string    	| not null              	|
 | remote_ok    	| boolean   	| not null              	|
 | salary       	| string    	|                       	|
 | tenure       	| string    	| not null              	|
 | role         	| string    	| not null              	|
-| tech         	| string    	|                       	|
+| tech         	| string    	| array                      	|
 | industry     	| string    	|                       	|
 | company_size 	| integer   	|                       	|
+| created_at  	| datetime  	| not null                      |
 * `employer_id` and `applicant_id` references `users`
-* columns subject to change. `tech` could contain multiple technologies for multiple stacks
-## `technologies`
+* index on `employer_id`, `company`
+* tech is an array of languages/tools required for the role
