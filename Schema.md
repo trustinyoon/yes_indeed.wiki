@@ -18,7 +18,7 @@
 | `title`      	| string    	| not null              	|
 | `company`    	| string  	| not null, indexed             |
 | `employer_id` | integer   	| not null, indexed, foreign key|
-| `applicant_id`| integer   	| array, foreign key            |
+| `applicant_ids`| integer   	| array, foreign key            |
 | `description` | text      	| not null              	|
 | `apply_url`	| string    	|                       	|
 | `featured`   	| boolean    	| not null                      |
@@ -30,7 +30,7 @@
 | `tech`       	| string    	| array                      	|
 | `industry`    | string    	|                       	|
 | `company_size`| integer   	|                       	|
-| `created_at  	| datetime  	| not null                      |
+| `created_at` 	| datetime  	| not null                      |
 * `employer_id` and `applicant_id` references `users`
 * index on `employer_id`, `company`
 * `tech` and `applicant_id` are arrays
