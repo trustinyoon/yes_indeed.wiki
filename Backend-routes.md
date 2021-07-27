@@ -1,13 +1,13 @@
-#Backend routes
-##HTML
+# Backend routes
+## HTML
 * `GET /`StaticPagesController#root` 
-##API Endpoints
-##`users`
+## API Endpoints
+### `users`
 * `POST /api/users` - sign up
-##`session`
+### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-##`jobs`
+### `jobs`
 * `GET /api/jobs` - returns feed of jobs (filtered by `data/params`)
 * `GET /api/jobs/:id` - returns specific job
 * `POST /api/jobs` - creates job posting
