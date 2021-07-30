@@ -28,6 +28,7 @@
 | `remote_ok`   | boolean   	| not null              	|
 | `salary`    	| string    	|                       	|
 | `tenure`      | string    	| not null              	|
+| `specialty`   | string    	| not null              	|
 | `role`       	| string    	| not null              	|
 | `tech`       	| string    	| array                      	|
 | `industry`    | string    	|                       	|
