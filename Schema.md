@@ -24,7 +24,7 @@
 | `description` | text      	| not null              	|
 | `apply_url`	| string    	|                       	|
 | `featured`   	| boolean    	| not null                      |
-| `location`   	| string    	| not null              	|
+| `locations`   | string    	| not null, array              	|
 | `remote_ok`   | boolean   	| not null              	|
 | `salary`    	| string    	|                       	|
 | `tenure`      | string    	| not null              	|
@@ -35,4 +35,4 @@
 | `created_at` 	| datetime  	| not null                      |
 * `employer_id` and `applicant_id` references `users`
 * index on `employer_id`, `company`
-* `tech` and `applicant_id` are arrays
+* `tech`, `locations`, and `applicant_id` are arrays
